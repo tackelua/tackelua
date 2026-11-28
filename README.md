@@ -40,11 +40,12 @@
 
 ---
 
-### 🤖 Agentic AI Workflows, CI/CD & Automation
-*Team-level AI agent orchestration, build pipelines, and Node.js browser/device automation.*
+### 🤖 Agentic AI Workflows, Test Automation & CI/CD
+*Qt/QML HMI automated testing, build pipelines, team AI agent orchestration, and Node.js browser/device automation.*
 
-- **Agentic AI Engineering Workflows** *(Team Internal + Private `Agent Agile Orchestrator`)* — Designing multi-agent coding workflows, automated PR review gates, and AI-assisted delivery pipelines for engineering teams.
+- **Qt/QML HMI Test Automation (Squish)** — Automated GUI regression testing for production Qt/QML HMI applications, object-map maintenance, and CI test execution.
 - **CI/CD & DevOps** — **Jenkins** automated build/test pipelines, Dockerized toolchains, and GitHub Actions.
+- **Agentic AI Engineering Workflows** *(Team Internal + Private `Agent Agile Orchestrator`)* — Designing multi-agent coding workflows, automated PR review gates, and AI-assisted delivery pipelines for engineering teams.
 - **Node.js & Browser/Device Automation** — Production automation with **Playwright**, **Puppeteer**, Express/REST/WebSocket APIs, and Android ADB ([adb-auto-helper](https://github.com/tackelua/adb-auto-helper), [pkg-puppeteer](https://github.com/tackelua/pkg-puppeteer)).
 - **Desktop GUI Automation** — **[ImageAutoClicker-py](https://github.com/tackelua/ImageAutoClicker-py)** *(Public)* — Python + OpenCV multi-scale template matching automation utility.
 
