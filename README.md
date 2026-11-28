@@ -14,19 +14,15 @@
   <a href="https://www.youtube.com/@buigiathinh"><img src="https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube&logoColor=white" height="18" alt="YouTube"></a>
 </p>
 
-> 10+ years in systems & embedded engineering (since 2016). Currently serving as **Embedded Engineering Lead & Project Manager** working daily with **Qt/QML, Modern C++, and Embedded Linux**, while building **Agentic AI engineering workflows**, **Jenkins CI/CD pipelines**, and independent software/hardware tooling under **[GithSoft](https://githsoft.com)**.
+> 10+ years in systems & embedded engineering (since 2016). Currently serving as **Embedded Engineering Lead & Project Manager** working daily with **Qt/QML, Modern C++, and Embedded Linux (HMI application layer)**, while building **Agentic AI engineering workflows**, **Squish/Jenkins CI/CD pipelines**, and independent software/hardware tooling under **[GithSoft](https://githsoft.com)**.
 
 ---
 
 ### 🖥️ Core Engineering: Qt / QML & Modern C++
-*Production HMI/GUI architecture, QML Scene Graph, C++ Presenter/Plugin integration, MQTT telemetry, and memory benchmarking.*
+*Production HMI/GUI architecture, QtQuick/QML UI development, C++ Presenter/Plugin integration, and automated GUI testing.*
 
-- **[QtMqttDevicesEmulator](https://github.com/tackelua/QtMqttDevicesEmulator)** *(Public)* — Multi-device Qt5/QML & C++ MQTT IoT emulator with `Q_PROPERTY` bindings.
-- **[AnalogDigitsClock](https://github.com/tackelua/AnalogDigitsClock)** *(Public)* — Hybrid mechanical & digital clock rendered via QML Scene Graph.
-- **[Qt-PropertyHelper](https://github.com/tackelua/Qt-PropertyHelper)** *(Public)* — Header-only C++ macro/template helper eliminating `Q_PROPERTY` boilerplate.
-- **[Qt-Containers-Compare](https://github.com/tackelua/Qt-Containers-Compare)** *(Public)* — Micro-benchmarks across `QList`, `QVector`, `QLinkedList`, `QSet`, `QMap`, `QHash`.
-- **[QtTimerJS](https://github.com/tackelua/QtTimerJS)** *(Public)* — JS timer event support extension for Qt5.
-- **DemoQtAutomotive & QtDashboardSample** *(Private Showcase)* — 60 FPS Digital Instrument Cluster & modular plugin-based QML/C++ HMI architecture.
+- **Production Qt/QML & Modern C++ (C++17/20)** — Modular QML/C++ HMI applications on Embedded Linux, state-driven UI flows, C++ backend/presenter bindings, and automated GUI regression testing.
+- **[AnalogDigitsClock](https://github.com/tackelua/AnalogDigitsClock)** *(Public)* — Hybrid mechanical & digital clock UI built with Qt/QML (QtQuick).
 
 ---
 
